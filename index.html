@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlamMalang Rafting | Petualangan Arung Jeram Terbaik</title>
+    <meta name="description" content="Rasakan adrenalin arung jeram bersama AlamMalang. Paket rafting profesional dengan panduan ahli untuk pemula hingga profesional.">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SportsActivityLocation",
+      "name": "AlamMalang Rafting",
+      "description": "Penyedia layanan arung jeram dan outbound profesional.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Malang",
+        "addressRegion": "Jawa Timur",
+        "addressCountry": "ID"
+      },
+      "telephone": "+6281234567890",
+      "url": "https://www.alammalang.com"
+    }
+    </script>
+
+    <meta property="og:title" content="AlamMalang Rafting | Petualangan Arung Jeram Terbaik">
+    <meta property="og:description" content="Paket rafting profesional dengan panduan ahli untuk pengalaman tak terlupakan.">
+    <meta property="og:image" content="https://placehold.co/1200x630/005b96/white?text=AlamMalang+Rafting">
+    <meta property="og:url" content="https://www.alammalang.com">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="https://placehold.co/32x32/005b96/white?text=AM" type="image/x-icon">
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-color: #005b96;
+            --secondary-color: #ff7a59;
+            --text-color: #333;
+            --bg-light: #f4f7f6;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden; /* Mencegah geser kanan-kiri */
+            scroll-behavior: smooth;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* Typography */
+        h1, h2, h3 { margin-bottom: 1rem; color: var(--primary-color); }
+        h2 { font-size: 2.5rem; text-align: center; margin-bottom: 2rem; }
+        p { margin-bottom: 1rem; }
+
+        /* Layout & Utilities */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .section-padding { padding: 80px 0; }
+        .bg-light { background-color: var(--bg-light); }
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--secondary-color);
+            color: var(--white);
+            border-radius: 50px;
+            font-weight: bold;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #e0664a;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-in.appear {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Navbar */
+        header {
+            position: fixed;
+            top: 0; left: 0; width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary-color); }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { font-weight: 500; transition: var(--transition); }
+        .nav-links a:hover { color: var(--secondary-color); }
+        .menu-toggle { display: none; font-size: 1.5rem; cursor: pointer; }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://placehold.co/1920x1080/005b96/white?text=Rafting+Adventure') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            padding-top: 60px;
+        }
+        .hero h1 { font-size: 3.5rem; color: var(--white); margin-bottom: 1rem; animation: slideDown 1s ease; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; animation: slideUp 1s ease; }
+        @keyframes slideDown { from { opacity: 0; transform: translateY(-50px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes slideUp { from { opacity: 0; transform: translateY(50px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* Tentang Kami */
+        .tentang-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        /* Keunggulan */
+        .keunggulan-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .card-keunggulan {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: var(--transition);
+        }
+        .card-keunggulan:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .icon { font-size: 3rem; margin-bottom: 15px; }
+
+        /* Paket */
+        .paket-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .card-paket {
+            background: var(--white);
+            border: 1px solid #eee;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            transition: var(--transition);
+        }
+        .card-paket:hover { transform: scale(1.03); box-shadow: 0 10px 25px rgba(0,0,0,0.1); border-color: var(--primary-color); }
+        .paket-header { background: var(--primary-color); color: var(--white); padding: 20px; }
+        .paket-body { padding: 30px; }
+        .harga { font-size: 2rem; font-weight: bold; color: var(--secondary-color); margin: 15px 0; }
+        .paket-body ul { margin-bottom: 20px; text-align: left; }
+        .paket-body li { padding: 8px 0; border-bottom: 1px solid #eee; }
+
+        /* Galeri */
+        .galeri-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .galeri-item {
+            overflow: hidden;
+            border-radius: 10px;
+        }
+        .galeri-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .galeri-item:hover img { transform: scale(1.1); }
+
+        /* FAQ */
+        .faq-item {
+            background: var(--white);
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        .faq-question {
+            padding: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        .faq-item.active .faq-answer {
+            padding: 0 20px 20px 20px;
+            max-height: 200px;
+        }
+        .faq-item.active .faq-question { color: var(--primary-color); }
+
+        /* CTA Section */
+        .cta-section {
+            text-align: center;
+            background: var(--primary-color);
+            color: var(--white);
+        }
+        .cta-section h2 { color: var(--white); }
+
+        /* Google Maps */
+        .map-container { width: 100%; height: 400px; }
+        .map-container iframe { width: 100%; height: 100%; border: 0; }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: #ddd;
+            padding: 60px 0 20px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        .footer-col h3 { color: var(--white); margin-bottom: 20px; }
+        .footer-col ul li { margin-bottom: 10px; }
+        .footer-col a:hover { color: var(--secondary-color); }
+        .footer-bottom { text-align: center; padding-top: 20px; border-top: 1px solid #444; font-size: 0.9rem; }
+
+        /* Floating Elements */
+        .floating-wa, .back-to-top {
+            position: fixed;
+            right: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: var(--transition);
+            z-index: 1000;
+        }
+        .floating-wa {
+            bottom: 80px;
+            width: 60px; height: 60px;
+            background-color: #25D366;
+            font-size: 30px;
+        }
+        .floating-wa:hover { background-color: #128C7E; transform: scale(1.1); }
+        
+        .back-to-top {
+            bottom: 20px;
+            width: 50px; height: 50px;
+            background-color: var(--primary-color);
+            font-size: 24px;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+        }
+        .back-to-top.show { opacity: 1; visibility: visible; }
+        .back-to-top:hover { background-color: var(--secondary-color); }
+
+        /* Responsive Media Queries */
+        @media (max-width: 768px) {
+            .nav-links {
+                position: absolute;
+                top: 100%; left: 0; width: 100%;
+                background: var(--white);
+                flex-direction: column;
+                text-align: center;
+                padding: 20px 0;
+                box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+                clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+                transition: clip-path 0.4s ease-in-out;
+            }
+            .nav-links.active { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+            .menu-toggle { display: block; }
+            .tentang-grid, .footer-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">AlamMalang.</div>
+            <div class="menu-toggle" id="mobile-menu">☰</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="tentangkami.html">Tentang Kami</a></li>
+                <li><a href="paket.html">Paket</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="beranda" class="hero">
+        <div class="container">
+            <h1>Taklukkan Derasnya Arus</h1>
+            <p>Pengalaman arung jeram yang aman, menantang, dan tak terlupakan bersama tim profesional.</p>
+            <a href="#paket" class="btn">Lihat Paket Kami</a>
+        </div>
+    </section>
+
+    <section id="tentang-kami" class="section-padding bg-light fade-in">
+        <div class="container tentang-grid">
+            <div>
+                <h2>Tentang AlamMalang</h2>
+                <p>Kami adalah penyedia layanan petualangan alam terbuka yang berdedikasi untuk memberikan pengalaman arung jeram terbaik. Dengan rute sungai yang menantang namun aman, kami siap menguji adrenalin Anda.</p>
+                <p>Dipandu langsung oleh ahlinya, termasuk <strong>David Kusuma</strong> selaku Flow Specialist kami yang memastikan perhitungan algoritma debit air dan rute jeram berada pada tingkat keamanan dan keseruan maksimal.</p>
+                <a href="#galeri" class="btn">Lihat Keseruan Kami</a>
+            </div>
+            <div>
+                <img src="https://placehold.co/600x400/eeeeee/333333?text=Tim+Rafting" alt="Tim Rafting" loading="lazy" style="border-radius: 10px;">
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding fade-in">
+        <div class="container">
+            <h2>Mengapa Memilih Kami?</h2>
+            <div class="keunggulan-grid">
+                <div class="card-keunggulan">
+                    <div class="icon">🛡️</div>
+                    <h3>Standar Keamanan Tinggi</h3>
+                    <p>Peralatan berstandar internasional dengan pengecekan kelayakan rutin sebelum pengarungan.</p>
+                </div>
+                <div class="card-keunggulan">
+                    <div class="icon">🚣</div>
+                    <h3>Guide Berpengalaman</h3>
+                    <p>Instruktur dan pemandu yang bersertifikat siap menjaga dan mengarahkan perahu Anda.</p>
+                </div>
+                <div class="card-keunggulan">
+                    <div class="icon">🌲</div>
+                    <h3>Pemandangan Alam</h3>
+                    <p>Menyusuri sungai dengan panorama tebing dan hutan tropis yang memanjakan mata.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="paket" class="section-padding bg-light fade-in">
+        <div class="container">
+            <h2>Paket Rafting</h2>
+            <div class="paket-grid">
+                <div class="card-paket">
+                    <div class="paket-header">
+                        <h3>Family Trip</h3>
+                    </div>
+                    <div class="paket-body">
+                        <p>Cocok untuk pemula dan keluarga.</p>
+                        <div class="harga">Rp 150.000<span style="font-size:1rem; color:#666;">/pax</span></div>
+                        <ul>
+                            <li>✓ Jarak Tempuh 7 KM</li>
+                            <li>✓ Durasi 1.5 Jam</li>
+                            <li>✓ Peralatan Safety</li>
+                            <li>✓ Snack & Air Mineral</li>
+                        </ul>
+                        <a href="https://wa.me/6281234567890" class="btn">Pesan Sekarang</a>
+                    </div>
+                </div>
+                <div class="card-paket">
+                    <div class="paket-header" style="background-color: var(--secondary-color);">
+                        <h3>Adrenaline Rush</h3>
+                    </div>
+                    <div class="paket-body">
+                        <p>Jeram menantang untuk pencari sensasi.</p>
+                        <div class="harga">Rp 250.000<span style="font-size:1rem; color:#666;">/pax</span></div>
+                        <ul>
+                            <li>✓ Jarak Tempuh 12 KM</li>
+                            <li>✓ Durasi 2.5 Jam</li>
+                            <li>✓ Peralatan Safety Lengkap</li>
+                            <li>✓ Makan Siang Tradisional</li>
+                        </ul>
+                        <a href="https://wa.me/6281234567890" class="btn">Pesan Sekarang</a>
+                    </div>
+                </div>
+                <div class="card-paket">
+                    <div class="paket-header">
+                        <h3>Corporate Outbound</h3>
+                    </div>
+                    <div class="paket-body">
+                        <p>Paket lengkap untuk tim perusahaan.</p>
+                        <div class="harga">Custom</div>
+                        <ul>
+                            <li>✓ Rafting 10 KM</li>
+                            <li>✓ Team Building Games</li>
+                            <li>✓ Dokumentasi Premium</li>
+                            <li>✓ Konsumsi & Transportasi Lokal</li>
+                        </ul>
+                        <a href="https://wa.me/6281234567890" class="btn">Hubungi Kami</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="section-padding fade-in">
+        <div class="container">
+            <h2>Galeri Petualangan</h2>
+            <div class="galeri-grid">
+                <div class="galeri-item"><img src="https://placehold.co/400x300/005b96/white?text=Galeri+1" alt="Rafting 1" loading="lazy"></div>
+                <div class="galeri-item"><img src="https://placehold.co/400x300/ff7a59/white?text=Galeri+2" alt="Rafting 2" loading="lazy"></div>
+                <div class="galeri-item"><img src="https://placehold.co/400x300/333333/white?text=Galeri+3" alt="Rafting 3" loading="lazy"></div>
+                <div class="galeri-item"><img src="https://placehold.co/400x300/888888/white?text=Galeri+4" alt="Rafting 4" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="section-padding bg-light fade-in">
+        <div class="container text-center">
+            <h2>Blog & Artikel Terbaru</h2>
+            <p style="text-align: center;">Ikuti tips keselamatan, ulasan rute, dan cerita petualangan seru dari tim kami.</p>
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="#" class="btn">Baca Artikel</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding fade-in">
+        <div class="container">
+            <h2>Pertanyaan Populer (FAQ)</h2>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="faq-item">
+                    <div class="faq-question">Apakah aman untuk pemula yang tidak bisa berenang? <span>+</span></div>
+                    <div class="faq-answer"><p>Sangat aman. Setiap peserta diwajibkan memakai pelampung berstandar (life jacket) dan helm. Selain itu, Anda akan didampingi instruktur profesional di setiap perahu.</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Barang apa saja yang harus dibawa? <span>+</span></div>
+                    <div class="faq-answer"><p>Pakaian ganti, perlengkapan mandi, alas kaki yang tidak mudah lepas (sandal gunung/sepatu air), dan sunblock.</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Berapa jumlah minimal peserta untuk satu perahu? <span>+</span></div>
+                    <div class="faq-answer"><p>Satu perahu karet umumnya diisi oleh 4 hingga 5 peserta ditambah 1 orang pemandu (guide).</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding cta-section fade-in">
+        <div class="container">
+            <h2>Siap Mengarungi Jeram Bersama Kami?</h2>
+            <p>Jadwalkan petualangan Anda sekarang dan dapatkan penawaran khusus untuk rombongan.</p>
+            <a href="https://wa.me/6281234567890?text=Halo%20AlamMalang,%20saya%20ingin%20bertanya%20mengenai%20paket%20rafting." class="btn" style="background-color: #25D366; font-size: 1.1rem; margin-top: 15px;">Hubungi via WhatsApp</a>
+        </div>
+    </section>
+
+    <section class="fade-in">
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126438.3380635467!2d112.56174246855146!3d-7.978645344315277!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e78828b05899c0b%3A0x86c23ce0eb7707e4!2sMalang%2C%20Malang%20City%2C%20East%20Java!5e0!3m2!1sen!2sid!4v1714300000000!5m2!1sen!2sid" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>AlamMalang.</h3>
+                    <p>Menghadirkan pengalaman alam luar ruangan terbaik di Jawa Timur. Keamanan, keseruan, dan profesionalisme adalah prioritas kami.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Navigasi</h3>
+                    <ul>
+                        <li><a href="#beranda">Beranda</a></li>
+                        <li><a href="#tentang-kami">Tentang Kami</a></li>
+                        <li><a href="#paket">Paket</a></li>
+                        <li><a href="#galeri">Galeri</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Kontak Kami</h3>
+                    <ul>
+                        <li>📍 Basecamp AlamMalang, Jawa Timur</li>
+                        <li>📞 +62 812-3456-7890</li>
+                        <li>Operasional: 08.00 - 16.00 WIB</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 AlamMalang Rafting. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6281234567890" class="floating-wa" target="_blank" title="Chat WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="white" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+        </svg>
+    </a>
+    
+    <div class="back-to-top" id="backToTop" title="Kembali ke atas">
+        ⇧
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('mobile-menu');
+        const navLinks = document.getElementById('nav-links');
+        
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // FAQ Accordion
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                faqItems.forEach(i => i.classList.remove('active'));
+                if (!isActive) item.classList.add('active');
+            });
+        });
+
+        // Back to Top Button & Navbar Scroll Effect
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Scroll Animation (Intersection Observer)
+        const faders = document.querySelectorAll('.fade-in');
+        const appearOptions = {
+            threshold: 0.15,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('appear');
+                observer.unobserve(entry.target);
+            });
+        }, appearOptions);
+
+        faders.forEach(fader => {
+            appearOnScroll.observe(fader);
+        });
+    </script>
+</body>
+</html>
